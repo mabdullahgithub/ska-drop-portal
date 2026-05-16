@@ -1,6 +1,5 @@
 import { createFileRoute, Link, Outlet } from '@tanstack/react-router'
 import { ClerkFullLogo } from '@/assets/clerk-full-logo'
-import { Logo } from '@/assets/logo'
 import { LearnMore } from '@/components/learn-more'
 
 export const Route = createFileRoute('/clerk/(auth)')({
@@ -17,8 +16,11 @@ function ClerkAuthLayout() {
           to='/'
           className='relative z-20 flex items-center text-lg font-medium'
         >
-          <Logo className='me-2' />
-          Shadcn Admin
+          <img
+            src='/images/ksa-drop-logo-white.png'
+            alt='KSA Drop'
+            className='h-8 w-auto object-contain'
+          />
         </Link>
 
         <ClerkFullLogo className='relative m-auto size-96' />
